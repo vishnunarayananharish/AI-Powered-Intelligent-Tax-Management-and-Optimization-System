@@ -13,7 +13,7 @@ const User = require('./models/User');
 const TaxRule = require("./models/TaxRule");
 
 const { GoogleGenerativeAI } = require("@google/generative-ai");
-const genAI = new GoogleGenerativeAI("AIzaSyDhr-a7N35wE1hn4FAKURT7XmMebkPaMTY");
+const genAI = new GoogleGenerativeAI("Your-Gemini-API");
 
 const multer = require("multer");
 const Tesseract = require("tesseract.js");
